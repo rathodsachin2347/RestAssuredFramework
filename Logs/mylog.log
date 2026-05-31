@@ -1,0 +1,4 @@
+[INFO ] 2026-05-31 23:32:09.448 [main] RestAssuredAutomationFramework_test - Create User executed.
+[INFO ] 2026-05-31 23:32:10.630 [main] RestAssuredAutomationFramework_test - Get User Data executed.
+[INFO ] 2026-05-31 23:32:12.993 [main] RestAssuredAutomationFramework_test - Update User executed.
+[INFO ] 2026-05-31 23:32:14.180 [main] RestAssuredAutomationFramework_test - Delete User executed.
